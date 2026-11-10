@@ -1,0 +1,17 @@
+body {
+  background-color: black;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px;
+}
+
+header {
+  border-bottom: 1x solid#100f0f;padding-bottom: 15px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+nav {
+  color: #ffffff;
+padding: 5px 10px;
+}
